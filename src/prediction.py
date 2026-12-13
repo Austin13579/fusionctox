@@ -4,7 +4,7 @@ from torch.utils.data import DataLoader
 import argparse
 
 from metrics import evaluate
-from model import HybridCTox
+from model import FP_Model, FusionCTox_Sum, FusionCTox_Concat, FusionCTox_Film
 from utils import Encode_Data
 
 
